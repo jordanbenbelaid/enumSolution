@@ -1,0 +1,10 @@
+package com.qa.fulloop;
+
+public class Hamster extends Animal{
+
+    @Override
+    public String speak(){
+        return "hamster noise";
+    }
+
+}
