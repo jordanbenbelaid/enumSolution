@@ -1,9 +1,11 @@
 package com.qa.fulloop;
 
-public class Animal {
+public abstract class Animal{
 
     private int noOfLegs;
     private boolean hasFur;
+
+    public abstract String eat(String food);
 
     public Animal(){}
     public Animal(int noOfLegs, boolean hasFur) {

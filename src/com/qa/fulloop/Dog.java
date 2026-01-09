@@ -5,6 +5,11 @@ public class Dog extends Animal{
     private String name;
     private int age;
 
+    @Override
+    public String eat(String food) {
+        return null;
+    }
+
     public Dog(){}
     public Dog(int noOfLegs, boolean hasFur, String name, int age) {
         super(noOfLegs, hasFur);
@@ -16,4 +21,5 @@ public class Dog extends Animal{
     public String speak(){
         return "Woof";
     }
+
 }
